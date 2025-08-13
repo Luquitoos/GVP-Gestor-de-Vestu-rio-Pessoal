@@ -1,0 +1,41 @@
+# Compilados Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Diretórios de build / saída
+bin/
+out/
+target/
+build/
+dist/
+
+# Arquivos temporários / logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDEs e metadados de projeto
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+nbproject/
+.nb-gradle/
+
+# SO / arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ferramentas
+.qodo/
+
+# Dados de execução (persistência local)
+dados/
+
+# Arquivos auxiliares de compilação
+sources.txt
